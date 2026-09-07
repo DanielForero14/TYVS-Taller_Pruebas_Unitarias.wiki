@@ -38,11 +38,11 @@ aplicando 7 reglas de negocio en orden estricto:
 | Pruebas por ejemplo | 12 (RegistryTest) + 1 (PersonTest) |
 | Propiedades jqwik | 6 |
 
-## Páginas de esta Wiki
+   ## Páginas de esta Wiki
 
-- [TDD (Red-Green-Refactor)]
-- [Patron AAA]
-- [Clases de Equivalencia]
-- [BDD]
-- [Resultados]
-- [Reflexion Final]
+   - [[TDD (Red-Green-Refactor)]]
+   - [[Patron AAA]]
+   - [[Clases de Equivalencia]]
+   - [[BDD]]
+   - [[Resultados]]
+   - [[Reflexion Final]]
