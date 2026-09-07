@@ -75,4 +75,12 @@ una prueba contamine a otra.
 
 ## Ciclo 5 — Valor límite no cubierto (detectado por mutación, PIT)
 
-**🔴 Rojo (detectado
+**🔴 Rojo (detectado indirectamente):** PIT reportó un mutante sobreviviente en
+la línea `if (p.getAge() < MIN_AGE || ...)`: cambiar `<` por `<=` no rompía
+ninguna prueba, porque ninguna probaba exactamente `edad = 0`.
+
+**🟢 Verde:** Se agregó `shouldTreatAgeZeroAsUnderageNotInvalidAge`, que verifica
+que `edad = 0` da `UNDERAGE` (y no `INVALID_AGE`). Esto mató el mutante.
+
+**🔵 Refactor:** No fue necesario modificar producción; el defecto era de
+cobertura de pruebas, no de lógica.
